@@ -2,10 +2,30 @@
   "schema_version": "1.0",
   "name": "Quang Dao — Authored Papers",
   "description": "Self-hosted PDFs for papers listed on Quang Dao's website.",
-  "updated": "2026-11-03",
+  "updated": "2026-12-14",
   "version_policy": "Use the latest public ePrint or arXiv PDF available on the checked date. Conference proceedings and journal pages remain separate alternate-version links.",
   "homepage": "https://quangvdao.github.io/",
   "papers": [
+    {
+      "id": "2026/3264",
+      "title": "FastBool: Efficient Booleanity Checking via Structured Modular Projections",
+      "source_url": "https://eprint.iacr.org/2026/3264",
+      "mirror_url": "https://quangvdao.github.io/papers/authored/fastbool-efficient-booleanity-checking.pdf",
+      "artifact_basis": "IACR ePrint 2026/3264 PDF (posted 2026-12-12), downloaded 2026-12-14 from the Open Cryptology mirror, SHA-256 checked against its record",
+      "pages": 28,
+      "bytes": 415402,
+      "sha256": "e9b691b1228f497260f8a74ea4b748f55aa3eee0682dbe73b2b4d6e14472b6dc"
+    },
+    {
+      "id": "2026/3226",
+      "title": "Hotwire: Linking zkVM Tables without Fingerprints",
+      "source_url": "https://eprint.iacr.org/2026/3226",
+      "mirror_url": "https://quangvdao.github.io/papers/authored/hotwire-linking-zkvm-tables-without-fingerprints.pdf",
+      "artifact_basis": "author build of hotwire-paper (hotwire.pdf of 2026-12-13, 484,439 bytes, the size of the current ePrint PDF), copied 2026-12-14",
+      "pages": 40,
+      "bytes": 484439,
+      "sha256": "a2f26820938769cd621a06ee55e3e9c48b9e52e339233228e96307baadd3c1c7"
+    },
     {
       "id": "ECCC TR26-147",
       "title": "Cube-Root Soundness Is Optimal for the Line-versus-Point Test",
